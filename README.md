@@ -16,12 +16,13 @@ I'm Stefan, an iOS developer who loves building tools that save other developers
 - 🌱 I'm always learning: SwiftUI, the niceties of the latest iOS and Xcode, and shell scripting – it was here before the dinosaurs 🦖 and will still be here when aliens make friends with humans 🔮.
 - 👯 I'm looking to collaborate on all kinds of open-source software.
 - 🤔 I'm looking for help with my own [projects](https://www.stherold.com/documentation/me/projects).
-- 💬 Ask me about anything on [X][x] or [Mastodon][mastodon].
+- 💬 Ask me about anything on [X][x], [Mastodon][mastodon] or [Bluesky][bluesky].
 
 ## Connect With Me
 
 [<img alt="X" title="X" width="22" src="https://cdn.simpleicons.org/x/888888" />][x]&nbsp;&nbsp;
 [<img alt="Mastodon" title="Mastodon" width="22" src="https://cdn.simpleicons.org/mastodon" />][mastodon]&nbsp;&nbsp;
+[<img alt="Bluesky" title="Bluesky" width="22" src="https://cdn.simpleicons.org/bluesky" />][bluesky]&nbsp;&nbsp;
 [<img alt="LinkedIn" title="LinkedIn" width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" />][linkedin]
 
 ## Languages and Tools
@@ -57,4 +58,5 @@ I'm Stefan, an iOS developer who loves building tools that save other developers
 
 [x]: https://x.com/Blackjacxxx
 [mastodon]: https://mastodon.social/@blackjacx
+[bluesky]: https://bsky.app/profile/blackjacx.bsky.social
 [linkedin]: https://www.linkedin.com/in/stherold/
